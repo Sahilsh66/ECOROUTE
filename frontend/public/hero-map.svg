@@ -1,0 +1,16 @@
+<svg width="480" height="360" viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="480" height="360" rx="32" fill="#E8FFF4"/>
+  <path d="M40 280C120 260 120 200 200 180C280 160 280 220 360 200C420 184 448 136 448 136" stroke="#34D399" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 14"/>
+  <circle cx="120" cy="240" r="18" fill="white" stroke="#10B981" stroke-width="4"/>
+  <circle cx="120" cy="240" r="6" fill="#10B981"/>
+  <circle cx="360" cy="200" r="18" fill="white" stroke="#10B981" stroke-width="4"/>
+  <circle cx="360" cy="200" r="6" fill="#10B981"/>
+  <rect x="80" y="70" width="320" height="60" rx="12" fill="white" stroke="#D1FAE5" stroke-width="2"/>
+  <text x="100" y="100" fill="#064E3B" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600">EcoRoute Smart Suggestions</text>
+  <text x="100" y="122" fill="#047857" font-family="Arial, Helvetica, sans-serif" font-size="14">Low traffic • High fuel efficiency • Clean air</text>
+  <path d="M200 320C240 260 280 280 320 240" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+  <path d="M160 140H320" stroke="#A7F3D0" stroke-width="2" stroke-dasharray="4 8"/>
+  <circle cx="260" cy="120" r="10" fill="#FCD34D"/>
+  <circle cx="260" cy="120" r="4" fill="#F59E0B"/>
+</svg>
+

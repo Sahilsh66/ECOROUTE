@@ -1,0 +1,49 @@
+EcoRoute2_Rebuilt/
+├── backend
+│   ├── index.js
+│   └── package.json
+├── frontend
+│   ├── public
+│   ├── src
+│   │   ├── components
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Header.jsx
+│   │   │   ├── Loader.jsx
+│   │   │   ├── MapView.jsx
+│   │   │   ├── RouteDetails.jsx
+│   │   │   ├── RouteForm.jsx
+│   │   │   └── RouteResults.jsx
+│   │   ├── config
+│   │   │   └── env.js
+│   │   ├── hooks
+│   │   │   └── useRouteFetching.js
+│   │   ├── pages
+│   │   │   ├── Home.jsx
+│   │   │   ├── Loading.jsx
+│   │   │   └── Map.jsx
+│   │   ├── utils
+│   │   │   ├── api.js
+│   │   │   ├── getMultipleRoutes.js
+│   │   │   ├── test-coordinates.js
+│   │   │   ├── test-openrouter.js
+│   │   │   └── test-vehicle-calculations.js
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── Hero.jsx
+│   │   └── main.jsx
+│   ├── index.html
+│   ├── OPENAI_SETUP.md
+│   ├── package.json
+│   ├── README.md
+│   ├── test-complete-system.js
+│   ├── test-direct-osrm.js
+│   ├── test-exact-osrm.js
+│   ├── test-gemma-connection.js
+│   ├── test-india-osrm.js
+│   ├── test-routing.js
+│   ├── test-simple-osrm.js
+│   └── vite.config.js
+├── file_mapping.json
+├── generate_tree.py
+├── project_structure.txt
+└── README.md

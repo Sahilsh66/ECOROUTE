@@ -1,0 +1,157 @@
+[
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/OPENAI_SETUP.md",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/OPENAI_SETUP.md",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-5175d027/kukY.md"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/README.md",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/README.md",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/7ec8ac3b/ID4g.md"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/App.css",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/App.css",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/f6b98cf/jwt8.css"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/App.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/App.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/f6bb31b/bfcW.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/Hero.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/Hero.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/76309f62/QyF9.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/components/Footer.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/components/Footer.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/5df832ae/rpsz.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/components/Header.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/components/Header.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/7f2a96a0/g024.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/components/Loader.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/components/Loader.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/1afcb126/AzE3.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/components/MapView.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/components/MapView.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/407f3c10/p8Cn.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/components/RouteDetails.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/components/RouteDetails.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-55308bb4/2kZp.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/components/RouteForm.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/components/RouteForm.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-5d7a54e4/wrYl.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/components/RouteResults.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/components/RouteResults.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/4fdc400/s9i0.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/config/env.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/config/env.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/3902c2d0/SsdZ.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/hooks/useRouteFetching.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/hooks/useRouteFetching.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-3dd0c939/8hJE.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/main.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/main.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-6946867f/C0dt.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/pages/Home.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/pages/Home.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-2714518e/3a2j.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/pages/Loading.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/pages/Loading.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/7a17b7ab/7gIy.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/pages/Map.jsx",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/pages/Map.jsx",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/20f722cb/hatN.jsx"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/utils/api.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/utils/api.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/14165022/7g7X.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/utils/getMultipleRoutes.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/utils/getMultipleRoutes.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-29594b4/dDtH.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/utils/test-coordinates.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/utils/test-coordinates.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-dfa91ae/AAjr.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/utils/test-openrouter.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/utils/test-openrouter.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/55656c0e/yrXj.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/src/utils/test-vehicle-calculations.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/src/utils/test-vehicle-calculations.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-11300d2a/Ho77.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/test-complete-system.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/test-complete-system.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-775505ad/c8pI.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/test-direct-osrm.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/test-direct-osrm.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/3805093/VXt3.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/test-exact-osrm.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/test-exact-osrm.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/6a8375cb/rDfk.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/test-gemma-connection.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/test-gemma-connection.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-617cc170/R8zb.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/test-india-osrm.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/test-india-osrm.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/4ef19c03/ab6p.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/test-routing.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/test-routing.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-640ac110/RVwh.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/test-simple-osrm.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/test-simple-osrm.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/656d0d5c/mIYK.js"
+  },
+  {
+    "original": "/Users/sahilkumarsharma/Desktop/Eco Route/client/vite.config.js",
+    "target": "/Users/sahilkumarsharma/Desktop/EcoRoute2_Rebuilt/frontend/vite.config.js",
+    "random": "/Users/sahilkumarsharma/Desktop/EcoRoute2 copy/-2a7f2d79/MQMQ.js"
+  }
+]
